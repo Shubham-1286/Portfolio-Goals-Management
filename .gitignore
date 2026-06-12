@@ -1,0 +1,42 @@
+# Frontend
+node_modules/
+dist/
+build/
+.vite/
+*.local
+
+# Environment files (local secrets - NEVER commit)
+.env.local
+.env.*.local
+
+# Backend
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Database
+# *.db
+# *.sqlite
+
+# Misc
+.cache/
+*.bak
+*.tmp
